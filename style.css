@@ -1,0 +1,62 @@
+.main {
+  margin-top: 100px;
+}
+
+.logo-img {
+  display: block;
+  width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 10px;
+}
+
+.search-bar {
+  display: block;
+  width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 10px;
+  height: 40px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 24px;
+  border: 1px solid #c3c2c4 
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+}
+
+.search-btn {
+  background: #f0f4f9;
+  margin-top: 30px;
+  margin-right: 20px;
+  padding-top: 13px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  padding-right: 22px;
+  font-size: 20px;
+  border-radius: 13px;
+  border: #f0f4f9;
+}
+
+.lucky-btn {
+  background: #f0f4f9;
+  margin-top: 30px;
+  margin-right: 20px;
+  padding-top: 13px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  padding-right: 22px;
+  font-size: 20px;
+  border-radius: 13px;
+  border: #f0f4f9;
+}
+
+.google-lang {
+  text-align: center;
+  margin-top: 50px;
+}
